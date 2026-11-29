@@ -169,13 +169,13 @@
     "url": "https://goldhahn.swiss",
     "icon": "https://icons.duckduckgo.com/ip3/goldhahn.swiss.ico",
     "slug": "goldhahn",
-    "status": "up",
+    "status": "down",
     "uptime": "99.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "97.16%",
-    "time": 3553,
+    "time": 3552,
     "timeDay": 2220,
     "timeWeek": 6539,
     "timeMonth": 3962,
@@ -253,7 +253,8 @@
       "2026-09-11": 7,
       "2026-09-14": 52,
       "2026-09-28": 52,
-      "2026-11-01": 18
+      "2026-11-01": 18,
+      "2026-11-29": 16
     }
   },
   {
@@ -376,10 +377,10 @@
     "url": "https://www.seilers-werbeblog.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.seilers-werbeblog.ch.ico",
     "slug": "seilers-werbeblog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "98.96%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "98.98%",
     "uptimeMonth": "99.58%",
     "uptimeYear": "98.64%",
     "time": 1419,
@@ -440,7 +441,7 @@
       "2026-11-01": 26,
       "2026-11-10": 54,
       "2026-11-24": 94,
-      "2026-11-29": 11
+      "2026-11-29": 10
     }
   },
   {
@@ -448,13 +449,13 @@
     "url": "https://studiopm.ch",
     "icon": "https://icons.duckduckgo.com/ip3/studiopm.ch.ico",
     "slug": "studio-pm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "99.96%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "98.53%",
-    "time": 3984,
+    "time": 3983,
     "timeDay": 3227,
     "timeWeek": 3664,
     "timeMonth": 3210,
@@ -510,7 +511,7 @@
       "2026-10-14": 24,
       "2026-10-21": 24,
       "2026-10-28": 31,
-      "2026-11-29": 4
+      "2026-11-29": 3
     }
   },
   {
