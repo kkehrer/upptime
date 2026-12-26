@@ -369,19 +369,19 @@
     "url": "https://www.seilers-werbeblog.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.seilers-werbeblog.ch.ico",
     "slug": "seilers-werbeblog",
-    "status": "up",
-    "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.83%",
-    "uptimeMonth": "99.13%",
-    "uptimeYear": "98.59%",
+    "status": "down",
+    "uptime": "99.61%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "98.74%",
+    "uptimeMonth": "99.11%",
+    "uptimeYear": "98.60%",
     "time": 1373,
     "timeDay": 1250,
     "timeWeek": 1142,
     "timeMonth": 1098,
     "timeYear": 1343,
     "dailyMinutesDown": {
-      "2026-06-07": 657,
+      "2026-06-07": 583,
       "2026-06-08": 206,
       "2026-06-09": 555,
       "2026-06-10": 351,
@@ -433,7 +433,8 @@
       "2026-11-10": 54,
       "2026-11-24": 94,
       "2026-12-18": 262,
-      "2026-12-24": 118
+      "2026-12-24": 118,
+      "2026-12-26": 10
     }
   },
   {
@@ -441,19 +442,18 @@
     "url": "https://studiopm.ch",
     "icon": "https://icons.duckduckgo.com/ip3/studiopm.ch.ico",
     "slug": "studio-pm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.90%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "98.87%",
     "uptimeMonth": "99.16%",
-    "uptimeYear": "98.46%",
-    "time": 3961,
+    "uptimeYear": "98.47%",
+    "time": 3947,
     "timeDay": 3717,
     "timeWeek": 3368,
     "timeMonth": 3155,
     "timeYear": 3829,
     "dailyMinutesDown": {
-      "2026-06-24": 29,
       "2026-06-25": 171,
       "2026-06-26": 275,
       "2026-06-27": 493,
@@ -504,7 +504,8 @@
       "2026-10-21": 24,
       "2026-10-28": 31,
       "2026-12-18": 256,
-      "2026-12-24": 111
+      "2026-12-24": 111,
+      "2026-12-26": 3
     }
   },
   {
