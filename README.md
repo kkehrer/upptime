@@ -1,6 +1,6 @@
-# [📈 Live Status](https://up.pixelpirat.ch): <!--live status--> **🟩 All systems operational**
+# [📈 Live Status](https://up.digitalsource.ch): <!--live status--> **🟩 All systems operational**
 
-This repository contains the open-source uptime monitor and status page for [kkehrer projects](https://up.pixelpirat.ch), powered by [Upptime](https://github.com/upptime/upptime).
+This repository contains the open-source uptime monitor and status page for [kkehrer projects](https://up.digitalsource.ch), powered by [Upptime](https://github.com/upptime/upptime).
 
 [![Uptime CI](https://github.com/kkehrer/upptime/workflows/Uptime%20CI/badge.svg)](https://github.com/kkehrer/upptime/actions/workflows/uptime.yml)
 [![Response Time CI](https://github.com/kkehrer/upptime/workflows/Response%20Time%20CI/badge.svg)](https://github.com/kkehrer/upptime/actions/workflows/response-time.yml)
@@ -56,5 +56,5 @@ This repository contains the open-source uptime monitor and status page for [kke
 ## 📄 License
 
 - Powered by: [Upptime](https://github.com/upptime/upptime)
-- Code: [MIT](./LICENSE) © [kkehrer](https://up.pixelpirat.ch)
+- Code: [MIT](./LICENSE) © [kkehrer](https://up.digitalsource.ch)
 - Data in the `./history` directory: [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
