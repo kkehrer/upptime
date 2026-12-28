@@ -23,10 +23,15 @@ sites:
     url: https://www.seilers-werbeblog.ch
   - name: StudioPM
     url: https://studiopm.ch
-  - name: Wellenreiter
+  - name: Wellenreiter (CH)
+    slug: wellenreiter
     url: https://www.wellenreiter.consulting
     type: globalping
     location: Switzerland
+  - name: Wellenreiter Impressum
+    url: https://www.wellenreiter.consulting/impressum/
+    # "down", wenn der Text aus dem Footer fehlt
+    __dangerous__body_down_if_text_missing: "Datenschutzerklärung"
   - name: Photosphere
     url: https://www.association-photosphere.ch
   - name: Caminada
