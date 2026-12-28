@@ -177,7 +177,7 @@
     "time": 3553,
     "timeDay": 1840,
     "timeWeek": 3482,
-    "timeMonth": 4705,
+    "timeMonth": 3789,
     "timeYear": 3356,
     "dailyMinutesDown": {
       "2026-01-03": 28,
@@ -369,19 +369,19 @@
     "url": "https://www.seilers-werbeblog.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.seilers-werbeblog.ch.ico",
     "slug": "seilers-werbeblog",
-    "status": "up",
-    "uptime": "99.59%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.59%",
-    "uptimeMonth": "98.16%",
-    "uptimeYear": "98.52%",
+    "status": "down",
+    "uptime": "99.60%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "94.49%",
+    "uptimeMonth": "98.13%",
+    "uptimeYear": "98.57%",
     "time": 1371,
     "timeDay": 910,
     "timeWeek": 1114,
     "timeMonth": 1101,
     "timeYear": 1340,
     "dailyMinutesDown": {
-      "2026-06-07": 583,
+      "2026-06-07": 321,
       "2026-06-08": 206,
       "2026-06-09": 555,
       "2026-06-10": 351,
@@ -434,7 +434,8 @@
       "2026-11-24": 94,
       "2026-12-18": 262,
       "2026-12-24": 118,
-      "2026-12-26": 428
+      "2026-12-26": 428,
+      "2026-12-28": 10
     }
   },
   {
@@ -442,19 +443,19 @@
     "url": "https://studiopm.ch",
     "icon": "https://icons.duckduckgo.com/ip3/studiopm.ch.ico",
     "slug": "studio-pm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.55%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.72%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "94.69%",
     "uptimeMonth": "98.20%",
-    "uptimeYear": "98.39%",
-    "time": 3950,
+    "uptimeYear": "98.40%",
+    "time": 3949,
     "timeDay": 3266,
     "timeWeek": 3499,
     "timeMonth": 3321,
     "timeYear": 3824,
     "dailyMinutesDown": {
-      "2026-06-25": 171,
+      "2026-06-25": 117,
       "2026-06-26": 275,
       "2026-06-27": 493,
       "2026-06-28": 269,
@@ -505,7 +506,8 @@
       "2026-10-28": 31,
       "2026-12-18": 256,
       "2026-12-24": 111,
-      "2026-12-26": 421
+      "2026-12-26": 421,
+      "2026-12-28": 3
     }
   },
   {
