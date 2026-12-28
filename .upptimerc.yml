@@ -25,6 +25,8 @@ sites:
     url: https://studiopm.ch
   - name: Wellenreiter
     url: https://www.wellenreiter.consulting
+    type: globalping
+    location: Switzerland
   - name: Photosphere
     url: https://www.association-photosphere.ch
   - name: Caminada
@@ -39,6 +41,80 @@ sites:
     url: https://www.taormina-law.ch
   - name: UniqueReal
     url: https://www.uniquereal.ch
+
+  # SSL-Zertifikate: "down", sobald weniger als 7 Tage gültig
+  - name: Bartsch-Consulting SSL
+    url: www.bartsch-consulting.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.bartsch-consulting.ch.ico
+  - name: Cavedelorge SSL
+    url: cavedelorge.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/cavedelorge.ch.ico
+  - name: FelixAdvisory SSL
+    url: felixadvisory.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/felixadvisory.ch.ico
+  - name: Goldhahn SSL
+    url: goldhahn.swiss
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/goldhahn.swiss.ico
+  - name: kaikehrer SSL
+    url: kaikehrer.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/kaikehrer.ch.ico
+  - name: licht SSL
+    url: licht.kaikehrer.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/licht.kaikehrer.ch.ico
+  - name: licht2 SSL
+    url: licht2.kaikehrer.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/licht2.kaikehrer.ch.ico
+  - name: R2Partners SSL
+    url: r2partnersag.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/r2partnersag.ch.ico
+  - name: Seilers-Werbeblog SSL
+    url: www.seilers-werbeblog.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.seilers-werbeblog.ch.ico
+  - name: StudioPM SSL
+    url: studiopm.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/studiopm.ch.ico
+  - name: Wellenreiter SSL
+    url: www.wellenreiter.consulting
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.wellenreiter.consulting.ico
+  - name: Photosphere SSL
+    url: www.association-photosphere.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.association-photosphere.ch.ico
+  - name: Caminada SSL
+    url: www.caminada.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.caminada.ch.ico
+  - name: Kammerchor-ZO SSL
+    url: www.kammerchor-zo.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.kammerchor-zo.ch.ico
+  - name: Peyer-Marking SSL
+    url: www.peyer-marking.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.peyer-marking.ch.ico
+  - name: SchmidReisen SSL
+    url: www.schmidreisen.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.schmidreisen.ch.ico
+  - name: Taormina SSL
+    url: www.taormina-law.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.taormina-law.ch.ico
+  - name: UniqueReal SSL
+    url: www.uniquereal.ch
+    check: ssl
+    icon: https://icons.duckduckgo.com/ip3/www.uniquereal.ch.ico
 
 assignees:
   - kkehrer
